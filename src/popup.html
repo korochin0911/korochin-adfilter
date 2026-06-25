@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Korochin AdFilter</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="popup">
+    <main>
+      <header class="header">
+        <div>
+          <p class="eyebrow">Chrome Extension</p>
+          <h1>Korochin AdFilter</h1>
+        </div>
+        <span id="status-pill" class="pill">...</span>
+      </header>
+
+      <label class="switch-row">
+        <span>
+          <strong>広告ブロック</strong>
+          <small>広告・トラッカーの通信をブロックします。</small>
+        </span>
+        <input id="enabled-toggle" type="checkbox" role="switch">
+      </label>
+
+      <a class="options-link" href="options.html" target="_blank" rel="noreferrer">
+        詳細設定を開く
+      </a>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
